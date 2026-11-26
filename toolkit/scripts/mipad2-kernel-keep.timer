@@ -1,0 +1,11 @@
+[Unit]
+Description=Monthly kernel retention cleanup on Mi Pad 2
+
+[Timer]
+# 每月 1 号 04:17 触发（错开整点，避免与其他定时任务撞车）
+OnCalendar=*-*-01 04:17:00
+Persistent=true
+RandomizedDelaySec=30m
+
+[Install]
+WantedBy=timers.target

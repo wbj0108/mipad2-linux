@@ -1,0 +1,12 @@
+[Unit]
+Description=Keep only recent kernels on Mi Pad 2 (root partition is 10G)
+After=apt-daily.service apt-daily-upgrade.service
+ConditionPathExists=/usr/local/sbin/mipad2-kernel-keep.sh
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/mipad2-kernel-keep.sh
+# 绝不因清理失败而影响系统
+SuccessExitStatus=0 1 2
+Nice=10
+IOSchedulingClass=idle

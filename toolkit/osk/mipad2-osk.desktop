@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Mi Pad 2 Screen Keyboard
+Comment=Touch-friendly XTEST on-screen keyboard
+Exec=/usr/local/bin/mipad2-osk.py
+TryExec=/usr/local/bin/mipad2-osk.py
+Terminal=false
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
+OnlyShowIn=XFCE;

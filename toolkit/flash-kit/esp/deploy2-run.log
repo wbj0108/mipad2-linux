@@ -1,0 +1,54 @@
+=== 1. pushing repaired rootfs.img (8.59 GB) ===
+
+real	4m45.759s
+user	0m12.558s
+sys	0m37.336s
+pushed
+=== 2. rewriting the linux partition ===
+[01:55:15] wiped first 8 MiB
+[01:55:29]   wrote 536,870,912 / 8,589,934,592 bytes  (39.7 MB/s)
+[01:55:41]   wrote 1,073,741,824 / 8,589,934,592 bytes  (40.2 MB/s)
+[01:55:51]   wrote 1,610,612,736 / 8,589,934,592 bytes  (42.9 MB/s)
+[01:56:02]   wrote 2,147,483,648 / 8,589,934,592 bytes  (43.8 MB/s)
+[01:56:14]   wrote 2,684,354,560 / 8,589,934,592 bytes  (43.7 MB/s)
+[01:56:26]   wrote 3,221,225,472 / 8,589,934,592 bytes  (43.4 MB/s)
+[01:56:36]   wrote 3,758,096,384 / 8,589,934,592 bytes  (44.6 MB/s)
+[01:56:48]   wrote 4,294,967,296 / 8,589,934,592 bytes  (44.2 MB/s)
+[01:57:00]   wrote 4,831,838,208 / 8,589,934,592 bytes  (44.2 MB/s)
+[01:57:12]   wrote 5,368,709,120 / 8,589,934,592 bytes  (43.9 MB/s)
+[01:57:24]   wrote 5,905,580,032 / 8,589,934,592 bytes  (43.9 MB/s)
+[01:57:37]   wrote 6,442,450,944 / 8,589,934,592 bytes  (43.6 MB/s)
+[01:57:47]   wrote 6,979,321,856 / 8,589,934,592 bytes  (44.1 MB/s)
+[01:57:57]   wrote 7,516,192,768 / 8,589,934,592 bytes  (44.4 MB/s)
+[01:58:09]   wrote 8,053,063,680 / 8,589,934,592 bytes  (44.2 MB/s)
+[01:58:21]   wrote 8,589,934,592 / 8,589,934,592 bytes  (44.1 MB/s)
+[01:58:21] wrote 8,589,934,592 bytes in 186s
+[01:58:21] ext4 superblock magic OK (0xEF53)
+[01:58:21] REWRITE_DONE
+=== 3. kernel + initrd onto the ESP ===
+=== 4. installing into the ESP ===
+d-----        2026/11/15      1:29                grub                                                                 
+-a----         2024/12/1     10:42          30080 bootuwf.dll                                                          
+-a----         2024/12/1     10:42         105344 bootvhd.dll                                                          
+-a----         2024/12/1     10:44        1053568 memtest.exe                                                          
+-a----          2025/1/4      0:05          20480 BCD                                                                  
+-a----        2026/11/15      1:58       15108488 vmlinuz-6.8.0-149-generic                                            
+-a----        2026/11/15      1:58       65738721 initrd.img-6.8.0-149-generic                                         
+
+
+    鐩綍: X:\EFI\ubuntu
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----        2026/11/15      0:35         966664 shimx64.efi                                                          
+-a----        2026/11/15      0:35        2328456 grubx64.efi                                                          
+-a----        2026/11/15      0:35         856280 mmx64.efi                                                            
+-a----        2026/11/15      1:58            944 grub.cfg                                                             
+
+
+=== 5. arming one-shot boot ===
+操作成功完成。
+bootsequence            {e8a19f28-e050-11f1-983f-acc1ee611d9b}
+toolsdisplayorder       {memdiag}
+=== DEPLOY_ARMED ===

@@ -1,0 +1,2 @@
+event=button/lid.*open
+action=/usr/local/sbin/mipad2-lid-handler.sh open

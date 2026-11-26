@@ -1,0 +1,15 @@
+[Unit]
+Description=Long-press to right-click emulation for Mi Pad 2 touchscreen
+After=systemd-modules-load.service
+Wants=systemd-modules-load.service
+
+[Service]
+Type=simple
+Environment="LONG_CLICK_INTERVAL=800"
+Environment="LONG_CLICK_FUZZ=80"
+Environment="TOUCH_DEVICE_WHITELIST=FTSC1000:00 2808:509C"
+ExecStart=/usr/local/bin/evdev-rce
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
